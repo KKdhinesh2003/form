@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLAYER REGISTRATION FORM</title>
+</head>
+<style>
+    {
+        margin: 0;
+        padding: 1px;
+        box-sizing: border box;
+    }
+    BODY{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color:burlywood;
+        padding: 100px;
+    }
+    H2,H3{
+        text-align: center;
+        font-SIZE: 200;
+        font-style:normal;
+        color: DARK transparent;
+    }
+    .container{
+        width: 450px;
+        margin: 0 auto;
+        border: 10px solid;
+        border-radius: 15px;
+        max-width: 50;
+        padding: 20px 20px 30px 30px;
+        background-color:blanchedalmond;
+        
+    }
+    .willingness{
+        display: inline;
+    }
+    .gender{
+        display: inline;
+    }
+    label{
+        display: block;
+        padding: 2px;
+        font-weight:bold ;
+        margin-bottom: 10px;
+    }
+    input{
+        padding: 5px;
+        width: 65%;
+        border-color: black;
+        border-width:3px ;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    
+    input:focus{
+        
+        border:2px solid rgb(150, 35, 35);
+        background-color: rgb(245, 143, 143);
+        outline:none;
+        box-shadow: 20px;
+        outline:1px solid lightpink;
+    }
+    select:focus{
+         border:2px solid rgb(247, 115, 115);
+        background-color: rgb(245, 143, 143);
+        outline:none;
+    }
+
+
+
+button{
+    background-color: blueviolet;
+    margin: 100px;
+    transition: 0.3s;
+    width: 200px;;
+    border-color: solid black;
+    cursor: pointer;
+    
+}
+button:hover{
+    background-color: goldenrod;
+    font-weight: bold;
+    padding: 4px;
+    box-shadow: none;
+}
+
+</style>
+<body>
+    
+    <div class="container">
+        <h2> PLAYER REGISTRATION</h2> 
+        <h3>TAMIL NADU CRICKET ASSOCIATION</h3>
+        <form>
+            <label for="fullname">FULL NAME:</label>
+            <input type="text" placeholder="ENTER YOUR NAME" required><br><br>
+            <label for="age">AGE:</label>
+            <input type="int" placeholder="'ENTER YOUR AGE" id="age" name="age" required><br><br>
+            <label for="DOB">DATE OF BIRTH:</label>
+            
+            <input type="date" required><br><br>
+            <label for="email">EMAIL:</label>
+            <input type="email" placeholder="ENTER YOUR EMAIL" id="email" name="email" required><br><br>
+            <label for="address">ADDRESS:</label>
+            
+            <input type="text" placeholder="enter address" id="address" nmae="address" required><br><br>
+            <label for="TIME">TIME::</label>
+            <input type="time"  required><br><br>
+             <label for="matchmonth">MATCH MONTH:</label>
+            <input type="MONTH" ID="matchmonth" NAME="matchmonth" required><br><br>
+            <label for="matchdate&time">MATCH TIME:</label>
+            <input type="datetime-local" id="matchdate&time" name="matchdate&time" required><br><br>
+            <label for="password">PASSWORD:</label>
+            <input type="password" placeholder="ENTER YOUR password" required><br><br>
+            <label for="phonenumber">PHONE:</label>
+            <input type="tel" pattern="[0-9]{4}-[0-3]{2}-[0-9]{4}" required>
+           
+            <div class="willingness">
+                <label for="willingness">WILLINGNESS:</label><br><br>
+                <input type="checkbox">T20
+                <input type="checkbox">ODI
+                <input type="checkbox">TEST
+            </div><BR><BR>
+            <div class ="gender">
+                <label for="gender">GENDER:</label><br>
+                <input type="radio" name="gender" value="male" required>male
+                <input type="radio" name="gender" value="female" required>female
+            </div><br><br>
+            <LABEL for="POSITION">POSITION:</LABEL><br>
+            
+            <SELECT NAME="POSITION"  id="POSITION" required>
+                <option value="SELECT">select</option>
+                <option value="RIGHT HANDER">RIGHT HANDER</option>
+                <option value="LEFT HANDER">LEFT HANDER</option>
+            </SELECT><br><br>    
+            <label for="role">ROLE:</label><br>
+            
+            <SELECT name="role" id="role"  required>
+                <option value="select">select</option>
+                <option value="BATSMAN">BATSMAN</option>
+                <OPTION VALUE="BOWLER">BOWLER</OPTION>
+                <OPTION VALUE="ALL_ROUNDER">ALL_ROUNDER</OPTION>
+            </SELECT><br><br> 
+            <LABEL for="BOWLING TYPE">BOWLING TYPE:</LABEL><br>
+            
+            <SELECT NAME="bowling type"  id="bowling type" >
+                <option value="SELECT">select</option>
+                <option value="right arm medium">RIGHT HANDER</option>
+                <option value="left arm medium">LEFT HANDER</option>
+                <option value="right arm spin">right HAND spin</option>
+                <option value="left arm spin">left HAND spin</option>
+           
+            </SELECT><BR><BR>
+            <input type="image" src="viratpic.jpg" alt="dhinesh" width="350" height="250"><br><br>
+            <button type="submit">SUBMIT</button>
+            <input type="reset" value="reset">
+            
+            
+            
+        </form>
+
+</body>
+</html>
